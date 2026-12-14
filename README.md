@@ -2,7 +2,9 @@
 
 Zero-dependency Python stdio MCP server for **LaunchShield** ([https://audit.ii-x.com](https://audit.ii-x.com)) — run a 25-point deterministic website launch readiness audit right inside **Cursor, Claude Desktop, Windsurf, or any MCP agent**.
 
-[![LaunchShield Live](https://audit.ii-x.com/api/v1/badge.svg?score=96&grade=A&label=LaunchShield)](https://audit.ii-x.com)
+[![LaunchShield Live](https://audit.ii-x.com/api/v1/badge.svg?score=97&grade=A&label=LaunchShield)](https://audit.ii-x.com/r/d2a637757fd8)
+
+> **Live Dogfood Proof**: Auditing our own SaaS (`einvoice.ii-x.com`) caught 7 real bugs (missing CSP, missing `/terms` & `/refund`, 0 `<h1>` tags, 81-char title) — raising its live score from **[69/100 Grade C](https://audit.ii-x.com/r/1e564184f849)** to **[100/100 Grade A](https://audit.ii-x.com/r/74870d384c8c)** in 15 minutes.
 
 ## What It Checks (25 Deterministic Rules, 0 LLM Hallucinations)
 1. **Security & Vibe-Code Leak Hygiene**: HTTPS, HSTS, CSP, `X-Content-Type-Options`, clickjacking protection, exposed `/.env` & `/.git/HEAD`, hardcoded Stripe/Creem/OpenAI/GitHub/AWS/Supabase secrets in HTML.
