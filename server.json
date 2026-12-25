@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.iix-ai/launchshield",
+  "title": "LaunchShield \u2014 25-Point Pre-Launch Security & GEO Audit",
+  "description": "Run 25 deterministic security, secret-leak, Stripe/Creem, EAA accessibility & AI GEO checks.",
+  "repository": {
+    "url": "https://github.com/iix-ai/launchshield-mcp",
+    "source": "github"
+  },
+  "version": "1.0.2",
+  "websiteUrl": "https://audit.ii-x.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://audit.ii-x.com/mcp"
+    }
+  ]
+}
